@@ -1,4 +1,4 @@
-# Minutes Juliy 20th
+# Minutes July 20th
 
 ## Review of PRs 
 
