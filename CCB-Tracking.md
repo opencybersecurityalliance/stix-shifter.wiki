@@ -27,3 +27,7 @@ Still in Progress:
 ## New Process Subjects
 
 - Red Hat Certification and Embedding of Connecters in Images (RH Certification)
+
+## Other Business
+
+Request for Standard Powerpoint Collateral on Stix Shifter for usage outside of IBM Product Suite in the context of the community
