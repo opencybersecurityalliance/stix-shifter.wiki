@@ -3,21 +3,21 @@
 ## Review of PRs 
 
 Accepted since last CCB:
-- PR 363
-- PR 367 
-- PR 369
-- PR 371 
-- PR 372
-- PR 373
-- PR 374
-- PR 375
-- PR 377
+- [PR 363](../../issues/363)
+- [PR 367](../../issues/367)
+- [PR 369](../../issues/369)
+- [PR 371](../../issues/371)
+- [PR 372](../../issues/372)
+- [PR 373](../../issues/373)
+- [PR 374](../../issues/374)
+- [PR 375](../../issues/375)
+- [PR 377](../../issues/377)
 
 Still in Progress:
 
-- PR 315 Alert Flex Still in Review (Exchange is carrying on with back and forth)
+- [PR 315](../../issues/315) Alert Flex Still in Review (Exchange is carrying on with back and forth)
 
-- PR 173 Cortex Connector (No Response with Developer since 11/19) (Out of date, proposed deprecate)
+- [PR 173](../../issues/173) Cortex Connector (No Response with Developer since 11/19) (Out of date, proposed deprecate)
 
 ## Progress on Process
 
