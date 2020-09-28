@@ -1,3 +1,47 @@
+# Minutes September 28, 2020
+
+## Review of PRs
+
+Accepted since last CCB:
+- [PR 404](https://github.com/opencybersecurityalliance/stix-shifter/pull/404)
+- [PR 405](https://github.com/opencybersecurityalliance/stix-shifter/pull/405)
+- [PR 406](https://github.com/opencybersecurityalliance/stix-shifter/pull/406)
+- [PR 407](https://github.com/opencybersecurityalliance/stix-shifter/pull/407)
+- [PR 408](https://github.com/opencybersecurityalliance/stix-shifter/pull/408)
+- [PR 409](https://github.com/opencybersecurityalliance/stix-shifter/pull/409)
+- [PR 410](https://github.com/opencybersecurityalliance/stix-shifter/pull/410)
+- [PR 412](https://github.com/opencybersecurityalliance/stix-shifter/pull/412)
+- [PR 414](https://github.com/opencybersecurityalliance/stix-shifter/pull/414)
+- [PR 415](https://github.com/opencybersecurityalliance/stix-shifter/pull/415)
+- [PR 416](https://github.com/opencybersecurityalliance/stix-shifter/pull/416)
+- [PR 417](https://github.com/opencybersecurityalliance/stix-shifter/pull/417)
+- [PR 418](https://github.com/opencybersecurityalliance/stix-shifter/pull/418)
+- [PR 419](https://github.com/opencybersecurityalliance/stix-shifter/pull/419)
+- [PR 421](https://github.com/opencybersecurityalliance/stix-shifter/pull/421)
+- [PR 422](https://github.com/opencybersecurityalliance/stix-shifter/pull/422)
+- [PR 423](https://github.com/opencybersecurityalliance/stix-shifter/pull/423)
+- [PR 424](https://github.com/opencybersecurityalliance/stix-shifter/pull/424)
+- [PR 425](https://github.com/opencybersecurityalliance/stix-shifter/pull/425)
+- [PR 426](https://github.com/opencybersecurityalliance/stix-shifter/pull/426)
+- [PR 427](https://github.com/opencybersecurityalliance/stix-shifter/pull/427)
+- [PR 428](https://github.com/opencybersecurityalliance/stix-shifter/pull/428)
+- [PR 429](https://github.com/opencybersecurityalliance/stix-shifter/pull/429)
+- [PR 430](https://github.com/opencybersecurityalliance/stix-shifter/pull/430)
+- [PR 431](https://github.com/opencybersecurityalliance/stix-shifter/pull/431)
+- [PR 432](https://github.com/opencybersecurityalliance/stix-shifter/pull/432)
+- [PR 434](https://github.com/opencybersecurityalliance/stix-shifter/pull/434)
+- [PR 435](https://github.com/opencybersecurityalliance/stix-shifter/pull/435)
+- [PR 437](https://github.com/opencybersecurityalliance/stix-shifter/pull/437)
+- [PR 438](https://github.com/opencybersecurityalliance/stix-shifter/pull/438)
+- [PR 440](https://github.com/opencybersecurityalliance/stix-shifter/pull/440)
+- [PR 441](https://github.com/opencybersecurityalliance/stix-shifter/pull/441)
+- [PR 442](https://github.com/opencybersecurityalliance/stix-shifter/pull/442)
+- [PR 443](https://github.com/opencybersecurityalliance/stix-shifter/pull/443)
+- [PR 444](https://github.com/opencybersecurityalliance/stix-shifter/pull/444)
+- [PR 445](https://github.com/opencybersecurityalliance/stix-shifter/pull/445)
+- [PR 446](https://github.com/opencybersecurityalliance/stix-shifter/pull/446)
+
+
 # Minutes August 17, 2020
 
 ## Review of PRs
