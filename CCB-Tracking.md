@@ -11,16 +11,13 @@ Accepted since last CCB:
 - [PR 409](https://github.com/opencybersecurityalliance/stix-shifter/pull/409)
 - [PR 410](https://github.com/opencybersecurityalliance/stix-shifter/pull/410)
 - [PR 412](https://github.com/opencybersecurityalliance/stix-shifter/pull/412)
-- [PR 414](https://github.com/opencybersecurityalliance/stix-shifter/pull/414)
 - [PR 415](https://github.com/opencybersecurityalliance/stix-shifter/pull/415)
 - [PR 416](https://github.com/opencybersecurityalliance/stix-shifter/pull/416)
 - [PR 417](https://github.com/opencybersecurityalliance/stix-shifter/pull/417)
 - [PR 418](https://github.com/opencybersecurityalliance/stix-shifter/pull/418)
-- [PR 419](https://github.com/opencybersecurityalliance/stix-shifter/pull/419)
 - [PR 421](https://github.com/opencybersecurityalliance/stix-shifter/pull/421)
 - [PR 422](https://github.com/opencybersecurityalliance/stix-shifter/pull/422)
 - [PR 423](https://github.com/opencybersecurityalliance/stix-shifter/pull/423)
-- [PR 424](https://github.com/opencybersecurityalliance/stix-shifter/pull/424)
 - [PR 425](https://github.com/opencybersecurityalliance/stix-shifter/pull/425)
 - [PR 426](https://github.com/opencybersecurityalliance/stix-shifter/pull/426)
 - [PR 427](https://github.com/opencybersecurityalliance/stix-shifter/pull/427)
@@ -40,6 +37,11 @@ Accepted since last CCB:
 - [PR 444](https://github.com/opencybersecurityalliance/stix-shifter/pull/444)
 - [PR 445](https://github.com/opencybersecurityalliance/stix-shifter/pull/445)
 - [PR 446](https://github.com/opencybersecurityalliance/stix-shifter/pull/446)
+
+Still in progress:
+- [PR 433](https://github.com/opencybersecurityalliance/stix-shifter/pull/433) Validation script for STIX bundles
+- [PR 420](https://github.com/opencybersecurityalliance/stix-shifter/pull/420) Governance
+- [PR 332](https://github.com/opencybersecurityalliance/stix-shifter/pull/332) Adding Python 3.7 and 3.8 to CI
 
 
 # Minutes August 17, 2020
